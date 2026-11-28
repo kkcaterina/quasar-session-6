@@ -1,38 +1,7 @@
-# Quasar App (quasar-session-6)
+# Практика
+1.	Создайте страницу StudentsPage.vue — таблицу студентов с кнопкой «Подробнее» для каждого.
+2.	По нажатию «Подробнее» выполните переход на StudentPage.vue с нужным :id.
+3.	На StudentPage.vue отобразите имя, оценку и рассчитайте статус («Сдал» / «Не сдал», порог 60 баллов).
+4.	Добавьте кнопку «Назад к списку» — программная навигация через router.push("/students").
+5.	Убедитесь, что при вводе несуществующего ID отображается сообщение об ошибке.
 
-## Install the dependencies
-
-```bash
-pnpm install
-# or: yarn/npm/bun install
-```
-
-### Start the app in development mode (HMR, error reporting, etc.)
-
-```bash
-quasar dev
-```
-
-### Format & Lint the files
-
-```bash
-pnpm run lint
-# or: yarn/npm/bun run lint
-```
-
-...or just check formatting & linting:
-
-```bash
-pnpm run lint:check
-# or: yarn/npm/bun run lint:check
-```
-
-### Build the app for production
-
-```bash
-quasar build
-```
-
-### Customize the configuration
-
-See [Configuring quasar.config.js](https://v2.quasar.dev/quasar-cli-vite/quasar-config-file).
