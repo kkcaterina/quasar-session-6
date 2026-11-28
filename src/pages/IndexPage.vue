@@ -1,11 +1,5 @@
 <script setup>
-const students = [
-  { id: 1, name: 'Алия Иванова' },
-  { id: 2, name: 'Борис Петров' },
-  { id: 3, name: 'Вера Сидорова' },
-  { id: 4, name: 'Инга Игнатова' },
-  { id: 5, name: 'Роберт Сычев' },
-]
+import { students } from '../data/students'
 </script>
 
 <template>

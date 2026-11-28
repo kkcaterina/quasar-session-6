@@ -6,7 +6,7 @@ const leftDrawerOpen = ref(false)
 const links = [
   { label: 'Главная', icon: 'home', to: '/', exact: true },
   { label: 'Студенты', icon: 'school', to: '/students' },
-  { label: 'О курсе', icon: 'info', to: '/about' },
+  { label: 'О проекте', icon: 'info', to: '/about' },
 ]
 </script>
 
